@@ -1,0 +1,47 @@
+#!/usr/bin/env bash
+# Nano shortcut: load the workspace environment, then launch or control a task.
+set -e
+
+action="${1:-help}"
+if [ "$#" -gt 0 ]; then shift; fi
+case "$action" in
+  robot) ;;
+  bridge-status|bridge-watch|localization-watch)
+    if [ "$#" -gt 0 ]; then exit 2; fi ;;
+  *)
+    echo 'Usage: pool_nano [robot [launch arguments]|bridge-status|bridge-watch|localization-watch]'
+    [ "$action" = help ] && exit 0
+    exit 2 ;;
+esac
+
+pool_ws="${POOL_WS:-}"
+if [ -z "$pool_ws" ]; then
+  pool_ws="$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")"
+  while [ ! -f "$pool_ws/install/local_setup.bash" ] && [ "$pool_ws" != / ]; do
+    pool_ws="$(dirname "$pool_ws")"
+  done
+fi
+if [ ! -f "$pool_ws/install/local_setup.bash" ]; then
+  printf '%s\n' 'Workspace install/local_setup.bash not found. Build first or set POOL_WS.' >&2
+  exit 1
+fi
+
+source /opt/ros/humble/setup.bash
+source "$pool_ws/install/local_setup.bash"
+export ROS_DOMAIN_ID="${ROS_DOMAIN_ID:-0}"
+
+
+case "$action" in
+  robot)
+    exec ros2 launch h7_robot_bringup robot_bringup.launch.py "$@"
+    ;;
+  bridge-status)
+    exec ros2 topic echo /pool_cleaning/hardware/control_state interfaces/msg/ControlState --once --full-length
+    ;;
+  bridge-watch)
+    exec ros2 topic echo /pool_cleaning/hardware/control_state interfaces/msg/ControlState --full-length
+    ;;
+  localization-watch)
+    exec ros2 topic echo /pool_cleaning/localization_status std_msgs/msg/String --full-length
+    ;;
+esac

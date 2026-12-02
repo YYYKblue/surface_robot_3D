@@ -1,0 +1,12 @@
+pool_h7_bridge:
+  ros__parameters:
+    serial_enabled: false
+    output_enabled: false
+    # Shared RS485 bus (V4 fleet); this is the only physical serial owner.
+    # Explicit brush_supported:=false keeps brush commands disabled.
+    brush_supported: true
+    # Default manual speed (legacy parameter name), integer 0..100%.
+    low_speed_percent: 20
+    serial_port: /dev/serial/by-path/platform-3610000.usb-usb-0:2.4:1.0-port0
+    baud: 115200
+    ui_enabled: true

@@ -1,0 +1,10 @@
+# Example only. Replace the map name and every coordinate with surveyed map
+# coordinates; these points are not inferred from the user's photograph.
+map_name: replace_with_your_map_directory_name
+map_frame: map
+boundary_closed: false
+boundary_xy:
+  - [-3.0, 0.0]
+  - [0.0, 0.0]
+  - [0.0, 2.0]
+  - [3.0, 2.0]

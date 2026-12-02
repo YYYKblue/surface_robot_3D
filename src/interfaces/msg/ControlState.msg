@@ -1,0 +1,15 @@
+builtin_interfaces/Time stamp
+bool connected
+string connection_id
+uint32 epoch
+string state
+string source
+bool armed
+string result
+float64 ctrl_age_sec
+float64 ack_age_sec
+bool allow_fifth_thruster
+bool brush_supported
+bool motion_authorized
+string owner
+string reason

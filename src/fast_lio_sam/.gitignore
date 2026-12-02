@@ -1,0 +1,14 @@
+build
+Log/*.png
+Log/*.txt
+Log/*.csv
+Log/*.pdf
+Log/*.log
+.vscode/c_cpp_properties.json
+.vscode/settings.json
+*.pcd
+*.scd
+PCD/*.txt
+PCD/*.fg
+PCD/*.pgm
+PCD/*.yaml

@@ -1,0 +1,14 @@
+{
+  "network": {
+    "enabled": true,
+    "bind": "0.0.0.0",
+    "port": 8766
+  },
+  "h7": {
+    "enabled": false,
+    "port": "/dev/serial/by-path/platform-3610000.usb-usb-0:2.4:1.0-port0",
+    "baud": 115200,
+    "motor_profile": "original_bldc"
+  },
+  "client_timeout_sec": 2.0
+}

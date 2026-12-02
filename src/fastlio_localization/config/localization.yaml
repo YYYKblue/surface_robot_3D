@@ -1,0 +1,12 @@
+pool_localization_manager:
+  ros__parameters:
+    stable_sec: 1.0
+    pose_max_age_sec: 0.50
+    # Match the input/observation budget; readiness remains diagnostic for cleaning.
+    scan_max_age_sec: 0.50
+    scan_valid_fraction_min: 0.05
+    scan_overlap_min: 0.30
+    scan_map_match_radius_m: 0.15
+    jump_distance_m: 0.35
+    jump_angle_rad: 0.4363323129985824
+    boundary_margin_m: 0.15

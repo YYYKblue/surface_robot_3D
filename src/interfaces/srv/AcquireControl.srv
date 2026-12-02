@@ -1,0 +1,8 @@
+string owner
+---
+bool success
+string message
+string token
+uint32 epoch
+uint32 first_command_timeout_ms
+uint32 max_command_ttl_ms

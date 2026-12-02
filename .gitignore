@@ -1,0 +1,32 @@
+# ROS 2 / colcon workspace outputs
+/build/
+/install/
+/log/
+/.ros/
+
+# Embedded firmware is maintained outside this repository
+/firmware/
+
+# Python build and test artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+.venv/
+
+# Local recordings and temporary workspace files
+*.db3
+*.mcap
+/temp/
+
+# Machine-specific configuration and credentials
+/.aws/
+/.agents/
+/.codex/
+.env
+.env.local
+*.swp
+*~
+.DS_Store
+Thumbs.db

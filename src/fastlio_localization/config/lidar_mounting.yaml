@@ -1,0 +1,11 @@
+# One mounting transform shared by FASTLIO pose conversion and MID360 projection.
+base_frame: base_link
+lidar_frame: lidar
+sensor_frame: livox_frame
+x: 0.19
+y: 0.0
+# Measured above the hull TOP-face centre (base_link), not its mid-height.
+z: 0.12
+roll: -0.03449
+pitch: 0.37531
+yaw: 0.0

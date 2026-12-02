@@ -1,0 +1,12 @@
+map_name: map_20261024_163046_458234
+map_frame: map
+boundary_source: PGM wall-centre estimate
+boundary_xy:
+- - -0.733729
+  - 0.400051
+- - 1.972521
+  - 0.040737
+- - 1.775096
+  - -1.446214
+- - -0.931155
+  - -1.0869

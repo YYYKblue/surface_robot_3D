@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>h7_underwater_motion</name><version>0.1.0</version>
+  <description>Shared protocol and executor for individual underwater actions</description>
+  <maintainer email="meyer@example.com">meyer</maintainer><license>Proprietary</license>
+  <buildtool_depend>ament_python</buildtool_depend>
+  <test_depend>python3-pytest</test_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

@@ -1,0 +1,19 @@
+pool_mid360:
+  ros__parameters:
+    cloud_topic: /livox/lidar
+    scan_topic: /pool_cleaning/scan
+    base_frame: base_link
+    cloud_max_age_sec: 0.50
+    # Raw lidar XYZ radius, before TF.
+    sensor_min_range_m: 0.20
+    # Slice in base_link, after the mounting TF. Adjust for the actual wall
+    # and mounting height; 3D points above/below this slice are not wall rays.
+    # Height limits are in the hull-top frame, after the calibrated tilted TF.
+    min_height_m: -0.15
+    max_height_m: 0.20
+    range_min_m: 0.15
+    range_max_m: 10.0
+    bins: 720
+    hull_half_length_m: 0.25
+    hull_half_width_m: 0.225
+    self_filter_margin_m: 0.015

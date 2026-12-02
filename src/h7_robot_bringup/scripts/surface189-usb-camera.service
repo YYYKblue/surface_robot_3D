@@ -1,0 +1,13 @@
+[Unit]
+Description=Surface 189 USB camera RTSP stream
+After=network.target
+
+[Service]
+User=nvidia
+SupplementaryGroups=video
+ExecStart=/usr/bin/python3 /usr/local/libexec/surface189/usb_camera_rtsp.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
